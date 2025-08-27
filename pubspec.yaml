@@ -1,0 +1,31 @@
+name: store_and_sales_system
+description: "A comprehensive stock and sales management system designed for small local businesses. Manages products, tracks sales, controls inventory, and analyzes profitability - all offline with local database."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+  sqflite: ^2.0.0
+  path: ^1.0.0
+  intl: ^0.20.2   
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/image.png
+    - assets/images/cardpayment.png
+    - assets/images/productpresentation.png
+    - assets/images/addproduct.png
+    
